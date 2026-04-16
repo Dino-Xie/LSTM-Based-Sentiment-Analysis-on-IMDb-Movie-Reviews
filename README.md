@@ -38,13 +38,17 @@
 | train[1] | [1, 194, 1153, 194, 8255, 78, 228, 5, 6, 1463, 4369, 5012, 134, 26, 4, 715, 8, 118, 1634, 14] | 0 (negative) |
 | train[2] | [1, 14, 47, 8, 30, 31, 7, 4, 249, 108, 7, 4, 5974, 54, 61, 369, 13, 71, 149, 14] | 0 (negative) |
 
-token 反解示意（前 30 個詞，與上表相同樣本）：
+token 反解示意（與上表相同樣本，且僅反解前 20 個 token）：
 
 | Sample | 反解文字片段 | 標籤 |
 |---|---|---|
-| train[0] | <START> this film was just brilliant casting location scenery story direction everyone's really suited the part they played and you could just imagine being there robert <UNK> is an amazing | 1 (positive) |
-| train[1] | <START> big hair big boobs bad music and a giant safety pin these are the words to best describe this terrible movie i love cheesy horror movies and i've seen | 0 (negative) |
-| train[2] | <START> this has to be one of the worst films of the 1990s when my friends i were watching this film being the target audience it was aimed at we | 0 (negative) |
+| train[0] | <START> this film was just brilliant casting location scenery story direction everyone's really suited the part they played and you | 1 (positive) |
+| train[1] | <START> big hair big boobs bad music and a giant safety pin these are the words to best describe this | 0 (negative) |
+| train[2] | <START> this has to be one of the worst films of the 1990s when my friends i were watching this | 0 (negative) |
+
+補充說明：
+- token id `1` 代表 `<START>`（句子起始符號）。
+
 
 特殊 token 說明：
 - `<PAD>`：補零位置
