@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Conda local files
+.conda/
+
+# VS Code local settings/history
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and temp
+*.log
+*.tmp
+
+# Trained model artifacts (large binaries)
+*.keras
+*.h5
+
+# Output folder: keep report assets, ignore heavy artifacts
+outputs/*
+!outputs/metrics.json
+!outputs/training_history.png
+!outputs/confusion_matrix.png

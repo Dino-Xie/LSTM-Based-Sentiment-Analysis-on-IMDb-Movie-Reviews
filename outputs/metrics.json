@@ -1,0 +1,55 @@
+{
+  "config": {
+    "max_features": 20000,
+    "max_len": 200,
+    "embedding_dim": 128,
+    "lstm_units": 64,
+    "dropout": 0.3,
+    "recurrent_dropout": 0.3,
+    "batch_size": 64,
+    "epochs": 10,
+    "learning_rate": 0.001,
+    "validation_size": 10000,
+    "random_seed": 42,
+    "output_dir": "outputs"
+  },
+  "test_loss": 0.41224148869514465,
+  "test_accuracy": 0.8321200013160706,
+  "classification_report": {
+    "0": {
+      "precision": 0.8433545612439004,
+      "recall": 0.81576,
+      "f1-score": 0.829327802854703,
+      "support": 12500.0
+    },
+    "1": {
+      "precision": 0.8215973351925013,
+      "recall": 0.84848,
+      "f1-score": 0.8348223070565548,
+      "support": 12500.0
+    },
+    "accuracy": 0.83212,
+    "macro avg": {
+      "precision": 0.8324759482182009,
+      "recall": 0.83212,
+      "f1-score": 0.8320750549556288,
+      "support": 25000.0
+    },
+    "weighted avg": {
+      "precision": 0.8324759482182009,
+      "recall": 0.83212,
+      "f1-score": 0.8320750549556288,
+      "support": 25000.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      10197,
+      2303
+    ],
+    [
+      1894,
+      10606
+    ]
+  ]
+}
